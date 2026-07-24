@@ -1,0 +1,7 @@
+FROM tomcat:10.1-jdk21
+
+COPY target/gestion-cotisations-1.0-SNAPSHOT.war /usr/local/tomcat/webapps/gestion-cotisations.war
+
+EXPOSE 8080
+
+CMD ["catalina.sh", "run"]

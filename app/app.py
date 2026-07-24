@@ -1,1 +1,0 @@
-print("DevSecOps Kubernetes Project")

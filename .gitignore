@@ -216,3 +216,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Java build
+target/
+*.war
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
