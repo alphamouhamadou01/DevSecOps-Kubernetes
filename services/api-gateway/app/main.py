@@ -23,3 +23,13 @@ async def products():
         )
 
     return response.json()
+
+
+@app.get("/auth")
+async def auth():
+    async with httpx.AsyncClient() as client:
+        response = await client.get(
+            "http://auth-service:8000/"
+        )
+
+    return response.json()
